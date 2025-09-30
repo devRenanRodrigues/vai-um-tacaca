@@ -20,7 +20,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 // Botão "Peça agora"
 document.querySelector(".order-btn").addEventListener("click", () => {
-  window.open("https://wa.me/5591999999999?text=Olá! Quero pedir um Tacacá.", "_blank");
+  window.open("https://wa.me/5591900000000?text=Olá! Quero pedir um Tacacá.", "_blank");
 });
 
 // ================= ANIMAÇÃO FADE-IN =================
